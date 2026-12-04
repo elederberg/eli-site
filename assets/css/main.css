@@ -346,12 +346,6 @@ i{
   margin-left: 45%;
 }
 
-.refills-copy{
-  margin-top: 68%;
-  position: absolute;
-  z-index: 2;
-}
-
 .dream-copy{
   margin-top: 12%;
   position: absolute;
@@ -457,7 +451,7 @@ i{
   z-index: 2;
   margin-top: 2%;
   margin-left: 11%;
-  margin-right: 18%;
+  margin-right: 30%;
 }
 
 .about-image{
@@ -472,7 +466,7 @@ i{
   right: 0;
   padding-right: 8vw;
   padding-left: 8vw;
-  padding-top: 4vw;
+  padding-top: 4.5vw;
   opacity: 0.75;
 }
 
@@ -546,11 +540,6 @@ i{
   position: relative;
 }
 
-.indi-text{
-  display: flex;
-  flex-wrap: wrap;
-}
-
 .indi-header{
   color: transparent;
   -webkit-text-stroke: 1px #F9F8F8;
@@ -572,7 +561,7 @@ i{
 
 .indi-header2{
   color: transparent;
-  -webkit-text-stroke: 1px #F9F8F8;
+  -webkit-text-stroke: 2px #F9F8F8;
   font-family: 'Agrandir Variable';
   font-size: 8vw;
   font-variation-settings: "wght" 700, "wdth" 200;
@@ -601,13 +590,28 @@ i{
 
 .indi-header4{
   color: transparent;
-  -webkit-text-stroke: 1px #F9F8F8;
+  -webkit-text-stroke: 2px #F9F8F8;
   font-family: 'Agrandir Variable';
   font-size: 8vw;
   font-variation-settings: "wght" 700, "wdth" 200;
   text-align: right;
   /* margin-left: auto; */
   margin-top: 1%;
+  margin-left: 38%;
+  position: absolute;
+  z-index: 4;
+  transition: all 400ms ease-in-out;
+}
+
+.indi-header5{
+  color: transparent;
+  -webkit-text-stroke: 2px #F9F8F8;
+  font-family: 'Agrandir Variable';
+  font-size: 8vw;
+  font-variation-settings: "wght" 700, "wdth" 200;
+  text-align: right;
+  /* margin-left: auto; */
+  margin-top: 0.5%;
   margin-left: 38%;
   position: absolute;
   z-index: 4;
@@ -633,22 +637,6 @@ i{
   position: relative;
   z-index: 2;
 }
-
-.indi-subtext2{
-  font-family: "Raleway";
-  font-size: 1.5vw;
-  color: #F9F8F8;
-  line-height: 130%;
-  margin-left: 9%;
-  margin-right: 9%;
-  position: absolute;
-  z-index: 2;
-}
-
-.sub-top{
-  margin-top: 6%;
-}
-
 
 .subtext1{
   margin-top: 23%;
@@ -683,37 +671,11 @@ i{
   /* width: 100%; */
 }
 
-.indi-video2{
-  width: 100%;
-  padding-bottom: 50%;
-  height: 0;
-}
-
 .indi-video3{
   width: 100%;
-  padding-bottom: 50%;
+  padding-bottom: 49.5%;
   height: 0;
   /* padding-top: 66%; */
-}
-
-
-.vimeo-vid{
-  position: absolute;
-  justify-content: center;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-}
-
-.vimeo-vid.is-active{
-  z-index: 5;
-}
-
-
-.vid2{
-  margin-top: 5%;
 }
 
 .indi-image{
@@ -731,11 +693,103 @@ i{
   margin-bottom: 7%;
 }
 
-.indi-poster{
+/* INDIVIDUAL SHORT FILM PAGES */
+
+.indi-text{
   display: flex;
+  flex-wrap: wrap;
+}
+
+.indi-text2{
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 9%;
+}
+
+.indi-video2{
+  /* width: 100%; */
+  padding-bottom: 38%;
+  height: 0;
+}
+
+.vimeo-vid{
   position: absolute;
-  left: 30%;
-  top: 112%;
+  justify-content: center;
+  top: 10%;
+  left: 1.5%;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.vimeo-vid.is-active{
+  z-index: 5;
+}
+
+.vimeo-vid2{
+  position: absolute;
+  justify-content: center;
+  top: 10%;
+  left: 1.5;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.vimeo-vid2.is-active{
+  z-index: 5;
+}
+
+.vimeo-vid3{
+  position: absolute;
+  justify-content: center;
+  top: 3%;
+  left: 1.5%;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.vimeo-vid3.is-active{
+  z-index: 5;
+}
+
+
+.indi-subtext2{
+  font-family: "Raleway";
+  font-weight: bolder;
+  font-size: 1.3vw;
+  color: #F9F8F8;
+  line-height: 130%;
+  /* padding-top: 5%; */
+  margin-left: 9%;
+  margin-right: 9%;
+  position: absolute;
+  z-index: 2;
+}
+
+.sub-top{
+  padding-top: 7%;
+}
+
+.sub-top2{
+  padding-top: 6%;
+}
+
+.sub-top3{
+  padding-top: 3%;
+}
+
+.indi-info{
+ display: flex;
+ position: absolute;
+ left: 8.3%;
+  top: 132%;
+  font-family: "Raleway";
+  /* font-style: italic; */
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
   z-index: 1;
   justify-content: center;
   align-items: center;
@@ -743,8 +797,184 @@ i{
   padding-bottom: 1%;
 }
 
+.indi-info2{
+ display: flex;
+ position: absolute;
+ left: 2.5%;
+  top: 135%;
+  font-family: "Raleway";
+  /* font-style: italic; */
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
+  z-index: 1;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  padding-bottom: 1%;
+}
+
+.indi-info3{
+ display: flex;
+ position: absolute;
+ left: 9%;
+  top: 125%;
+  font-family: "Raleway";
+  /* font-style: italic; */
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
+  z-index: 1;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  padding-bottom: 1%;
+}
+
+.indi-poster{
+  display: flex;
+  position: absolute;
+  left: 60%;
+  top: 129%;
+  z-index: 1;
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+  padding-bottom: 1%;
+}
+
+.indi-poster2{
+  display: flex;
+  position: absolute;
+  left: 60%;
+  top: 122%;
+  z-index: 1;
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+  padding-bottom: 1%;
+}
+
+.indi-select{
+  display: flex;
+   position: absolute;
+   left: 8.5%;
+   top: 188%;
+   font-family: "Raleway";
+   font-style: italic;
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
+}
+
+.indi-select2{
+  display: flex;
+   position: absolute;
+   left: 9%;
+   top: 180%;
+   font-family: "Raleway";
+   font-style: italic;
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
+}
+
+.indi-select3{
+  display: flex;
+   position: absolute;
+   left: 9%;
+   top: 205%;
+   font-family: "Raleway";
+   font-style: italic;
+  font-size: 1.15vw;
+  color: #F9F8F8;
+  line-height: 178%;
+}
+
+
+.indi-stills{
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  gap: 25px;
+  left: 15%;
+  top: 255%;
+  z-index: 2;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+  /* height: 20%; */
+  padding-bottom: 1%;
+}
+
+.indi-stills2{
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  gap: 25px;
+  left: 15%;
+  top: 225%;
+  z-index: 2;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+  /* height: 20%; */
+  padding-bottom: 1%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .indi-stills > img{
+  scale .8; opacity: 0;
+  animation: fade-in linear forwards;
+  animation-timeline: view();
+  animation-range: 50px 600px;
+  }
+
+  @keyframes fade-in {
+
+    to { scale: 1; opacity: 1;}
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .indi-stills2 > img{
+  scale .8; opacity: 0;
+  animation: fade-in linear forwards;
+  animation-timeline: view();
+  animation-range: 50px 600px;
+  }
+
+  @keyframes fade-in {
+
+    to { scale: 1; opacity: 1;}
+  }
+}
+
+.refills-copy{
+  margin-top: 213%;
+  position: absolute;
+  z-index: 2;
+}
+
+.still-copy{
+  margin-top: 274%;
+  position: absolute;
+  z-index: 2;
+}
+
+.depo-copy{
+  margin-top: 458.5%;
+  position: absolute;
+  z-index: 2;
+}
+
+
+
+
+
 .mania{
   z-index: 1;
+  /* position: absolute; */
 }
 
 .mania.is-active{
