@@ -120,8 +120,18 @@ a:hover{
   text-decoration: none;
 }
 
+/* html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+} */
 
 /* HOME PAGE */
+
+.home-body{
+  background-color: black;
+  overflow-x: hidden;
+  max-width: 100%;
+}
 
 .home-headings{
   font-family: 'Charlevoix Pro';
@@ -142,7 +152,7 @@ a:hover{
 }
 
 .a-home{
-  color: #383838;
+  color: #F9F8F8;
   transition: all 250ms ease-in-out;
 }
 
@@ -159,17 +169,17 @@ a:hover{
 }
 
 .home-about:hover{
-  color: #B1B1B1;
-  border-color:  #B1B1B1;
+  color: #383838;
+  border-color:  #383838;
 }
 
 .b-home{
-  color: #383838;
+  color: #F9F8F8;
   transition: all 250ms ease-in-out;
 }
 
 .b-home:hover{
-  color: #B1B1B1;
+  color: #818181;
 }
 
 .background-vid{
@@ -177,7 +187,23 @@ a:hover{
   position: absolute;
   width: 100%;
   height: 100%;
+  opacity: 1;
+  overflow-x: hidden;
+
+  /* transform-origin: bottom; */
+
+  animation: background-vid-animation linear forwards;
+  animation-timeline: view();
+  animation-range: exit;
 }
+
+
+@keyframes background-vid-animation {
+  25% { opacity: 1;}
+  85%, 100% { opacity: 0; scale: 3}
+}
+
+
 
 .home3{
   align-items: center;
@@ -205,15 +231,24 @@ a:hover{
   text-decoration: underline;
   text-align: center;
   transition: all 250ms ease-in-out;
-  padding-bottom: 32.8%;
   padding-top: 3%;
+  padding-bottom: 32.8%;
+  opacity: 1;
+  animation: fade-out linear;
+  animation-timeline: view();
+  animation-range: exit -200px;
 }
 
-.home-header:hover{
+@keyframes fade-out{
+  to { opacity: 0;}
+}
+
+
+/* .home-header:hover{
   color: transparent;
   -webkit-text-stroke: 1px #F9F8F8;
   text-decoration: none;
-}
+} */
 
 .home-subhead2{
   color: #F5F4F4;
@@ -226,16 +261,19 @@ a:hover{
 
 .lower{
   position: absolute;
-  top: 85%;
+  top: 80%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 3;
   color: #F5F4F4;
   transition: all 250ms ease-in-out;
+  /* animation: fade-out linear;
+  animation-timeline: view();
+  animation-range: exit -500px; */
 }
 
 .lower2:hover{
-  color: #383838;
+  color: #818181;
 }
 
 .lower2{
@@ -340,28 +378,10 @@ i{
 .copyright{
   font-family: 'Charlevoix Pro';
   font-size: 1.2vw;
-  color: #383838;
+  color: #F9F8F8;
   margin-top: 2%;
   padding-bottom: 1%;
   margin-left: 45%;
-}
-
-.dream-copy{
-  margin-top: 12%;
-  position: absolute;
-  z-index: 2;
-}
-
-.stop-copy{
-  margin-top: 14%;
-  position: absolute;
-  z-index: 2;
-}
-
-.induce-copy{
-  margin-top: 16%;
-  position: absolute;
-  z-index: 2;
 }
 
 
@@ -400,9 +420,18 @@ i{
   transition: all 250ms ease-in-out;
 }
 
-.about-work:hover{
+/* .about-work:hover{
   color: #383838;
   border-color:  #383838;
+} */
+
+.b-about{
+  color: #383838;
+  transition: all 250ms ease-in-out;
+}
+
+.b-about:hover{
+  color: #B1B1B1;;
 }
 
 .about-about{
@@ -416,6 +445,10 @@ i{
   border-top: 0.2vw solid;
   z-index: 4;
   transition: all 250ms ease-in-out;
+}
+
+.a-about{
+  color: #383838;
 }
 
 .about-main{
@@ -831,6 +864,7 @@ i{
   padding-bottom: 1%;
 }
 
+
 .indi-poster{
   display: flex;
   position: absolute;
@@ -941,7 +975,7 @@ i{
   scale .8; opacity: 0;
   animation: fade-in linear forwards;
   animation-timeline: view();
-  animation-range: 50px 600px;
+  animation-range: 80px 800px;
   }
 
   @keyframes fade-in {
